@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CleanLive</string>
+    <string name="subtitle">Watch TikTok Live in clean fullscreen ready for screen broadcast</string>
+    <string name="tiktok_tab">TikTok Live</string>
+    <string name="stream_tab">Direct URL</string>
+    <string name="input_hint_tiktok">@username or TikTok live link</string>
+    <string name="input_hint_stream">Paste .m3u8 / .mp4 live stream URL</string>
+    <string name="btn_open_tiktok">Open Clean Live</string>
+    <string name="btn_open_stream">Play Direct Stream</string>
+    <string name="btn_open_tiktok_app">Open TikTok App</string>
+    <string name="recent_title">Recent Lives</string>
+    <string name="guide_title">How to go live on TikTok (without Stream Key)</string>
+    <string name="guide_step_1">1. Open the official TikTok app → + → LIVE → Mobile Gaming (Screen share) and tap Go LIVE.</string>
+    <string name="guide_step_2">2. Return here, enter the @username or live link, and tap Open Clean Live.</string>
+    <string name="guide_step_3">3. Use Clean Mode to hide page UI &amp; Double-tap or use Zoom so it fills the full screen.</string>
+    <string name="clean_mode_on">Clean Mode: ON</string>
+    <string name="clean_mode_off">Clean Mode: OFF</string>
+    <string name="error_empty_input">Please enter a @username or valid link first</string>
+</resources>
